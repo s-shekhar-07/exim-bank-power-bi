@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" role="img" aria-label="Star schema: Fact_Deals joined many to one with Dim_Date, Dim_Geography, Dim_Program and Dim_BusinessType" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<rect width="1200" height="680" rx="14" fill="#0d1117"/>
+<path d="M320 123 H375.0 V123 H430" fill="none" stroke="#58a6ff" stroke-width="2"/>
+<text x="334" y="115" fill="#e6edf3" font-size="17" font-weight="700" text-anchor="middle">1</text><text x="416" y="117" fill="#e6edf3" font-size="20" font-weight="700" text-anchor="middle">*</text>
+<path d="M320 453 H375.0 V173 H430" fill="none" stroke="#58a6ff" stroke-width="2"/>
+<text x="334" y="445" fill="#e6edf3" font-size="17" font-weight="700" text-anchor="middle">1</text><text x="416" y="167" fill="#e6edf3" font-size="20" font-weight="700" text-anchor="middle">*</text>
+<path d="M880 148 H825.0 V148 H770" fill="none" stroke="#58a6ff" stroke-width="2"/>
+<text x="866" y="140" fill="#e6edf3" font-size="17" font-weight="700" text-anchor="middle">1</text><text x="784" y="142" fill="#e6edf3" font-size="20" font-weight="700" text-anchor="middle">*</text>
+<path d="M880 453 H825.0 V198 H770" fill="none" stroke="#58a6ff" stroke-width="2"/>
+<text x="866" y="445" fill="#e6edf3" font-size="17" font-weight="700" text-anchor="middle">1</text><text x="784" y="192" fill="#e6edf3" font-size="20" font-weight="700" text-anchor="middle">*</text>
+<rect x="430" y="60" width="340" height="472" rx="8" fill="#161b22" stroke="#3fb950" stroke-width="1.5"/>
+<text x="446" y="89" fill="#3fb950" font-size="19" font-weight="700">Fact_Deals</text>
+<text x="754" y="89" fill="#9aa7b4" font-size="15" text-anchor="end">52,122 rows</text>
+<line x1="430" y1="103" x2="770" y2="103" stroke="#30363d"/>
+<text x="446" y="128" fill="#e6edf3" font-size="16" font-weight="600">Decision Date</text>
+<text x="754" y="128" fill="#e3b341" font-size="14" text-anchor="end">FK</text>
+<text x="446" y="153" fill="#e6edf3" font-size="16" font-weight="600">GeoKey</text>
+<text x="754" y="153" fill="#e3b341" font-size="14" text-anchor="end">FK</text>
+<text x="446" y="178" fill="#e6edf3" font-size="16" font-weight="600">ProgramKey</text>
+<text x="754" y="178" fill="#e3b341" font-size="14" text-anchor="end">FK</text>
+<text x="446" y="203" fill="#e6edf3" font-size="16" font-weight="600">BusinessKey</text>
+<text x="754" y="203" fill="#e3b341" font-size="14" text-anchor="end">FK</text>
+<text x="446" y="228" fill="#e6edf3" font-size="16" font-weight="600">Unique Identifier</text>
+<text x="754" y="228" fill="#e3b341" font-size="14" text-anchor="end">PK</text>
+<text x="446" y="253" fill="#9aa7b4" font-size="16" font-weight="400">Fiscal Year</text>
+<text x="446" y="278" fill="#9aa7b4" font-size="16" font-weight="400">Decision</text>
+<text x="446" y="303" fill="#9aa7b4" font-size="16" font-weight="400">Effective Date</text>
+<text x="446" y="328" fill="#9aa7b4" font-size="16" font-weight="400">Expiration Date</text>
+<text x="446" y="353" fill="#9aa7b4" font-size="16" font-weight="400">Approved/Declined Amount</text>
+<text x="446" y="378" fill="#9aa7b4" font-size="16" font-weight="400">Disbursed/Shipped Amount</text>
+<text x="446" y="403" fill="#9aa7b4" font-size="16" font-weight="400">Undisbursed Exposure Amount</text>
+<text x="446" y="428" fill="#9aa7b4" font-size="16" font-weight="400">Outstanding Exposure Amount</text>
+<text x="446" y="453" fill="#9aa7b4" font-size="16" font-weight="400">Small Business Authorized Amount</text>
+<text x="446" y="478" fill="#9aa7b4" font-size="16" font-weight="400">Woman Owned Authorized Amount</text>
+<text x="446" y="503" fill="#9aa7b4" font-size="16" font-weight="400">Minority Owned Authorized Amount</text>
+<rect x="40" y="60" width="280" height="247" rx="8" fill="#161b22" stroke="#58a6ff" stroke-width="1.5"/>
+<text x="56" y="89" fill="#58a6ff" font-size="19" font-weight="700">Dim_Date</text>
+<text x="304" y="89" fill="#9aa7b4" font-size="15" text-anchor="end">8,858 rows</text>
+<line x1="40" y1="103" x2="320" y2="103" stroke="#30363d"/>
+<text x="56" y="128" fill="#e6edf3" font-size="16" font-weight="600">Date</text>
+<text x="304" y="128" fill="#e3b341" font-size="14" text-anchor="end">PK</text>
+<text x="56" y="153" fill="#9aa7b4" font-size="16" font-weight="400">Calendar Year</text>
+<text x="56" y="178" fill="#9aa7b4" font-size="16" font-weight="400">Fiscal Year</text>
+<text x="56" y="203" fill="#9aa7b4" font-size="16" font-weight="400">Month Number, Month Name</text>
+<text x="56" y="228" fill="#9aa7b4" font-size="16" font-weight="400">Calendar Quarter, FY Quarter</text>
+<text x="56" y="253" fill="#9aa7b4" font-size="16" font-weight="400">Year-Month</text>
+<text x="56" y="278" fill="#9aa7b4" font-size="16" font-weight="400">Day Name, Is Weekend</text>
+<rect x="40" y="390" width="280" height="197" rx="8" fill="#161b22" stroke="#58a6ff" stroke-width="1.5"/>
+<text x="56" y="419" fill="#58a6ff" font-size="19" font-weight="700">Dim_Program</text>
+<text x="304" y="419" fill="#9aa7b4" font-size="15" text-anchor="end">52 rows</text>
+<line x1="40" y1="433" x2="320" y2="433" stroke="#30363d"/>
+<text x="56" y="458" fill="#e6edf3" font-size="16" font-weight="600">ProgramKey</text>
+<text x="304" y="458" fill="#e3b341" font-size="14" text-anchor="end">PK</text>
+<text x="56" y="483" fill="#9aa7b4" font-size="16" font-weight="400">Program</text>
+<text x="56" y="508" fill="#9aa7b4" font-size="16" font-weight="400">Policy Type</text>
+<text x="56" y="533" fill="#9aa7b4" font-size="16" font-weight="400">Decision Authority</text>
+<text x="56" y="558" fill="#9aa7b4" font-size="16" font-weight="400">Term</text>
+<rect x="880" y="85" width="280" height="197" rx="8" fill="#161b22" stroke="#58a6ff" stroke-width="1.5"/>
+<text x="896" y="114" fill="#58a6ff" font-size="19" font-weight="700">Dim_Geography</text>
+<text x="1144" y="114" fill="#9aa7b4" font-size="15" text-anchor="end">7,244 rows</text>
+<line x1="880" y1="128" x2="1160" y2="128" stroke="#30363d"/>
+<text x="896" y="153" fill="#e6edf3" font-size="16" font-weight="600">GeoKey</text>
+<text x="1144" y="153" fill="#e3b341" font-size="14" text-anchor="end">PK</text>
+<text x="896" y="178" fill="#9aa7b4" font-size="16" font-weight="400">Country</text>
+<text x="896" y="203" fill="#9aa7b4" font-size="16" font-weight="400">Exporter City</text>
+<text x="896" y="228" fill="#9aa7b4" font-size="16" font-weight="400">State Code</text>
+<text x="896" y="253" fill="#9aa7b4" font-size="16" font-weight="400">State Name</text>
+<rect x="880" y="390" width="280" height="172" rx="8" fill="#161b22" stroke="#58a6ff" stroke-width="1.5"/>
+<text x="896" y="419" fill="#58a6ff" font-size="19" font-weight="700">Dim_BusinessType</text>
+<text x="1144" y="419" fill="#9aa7b4" font-size="15" text-anchor="end">16 rows</text>
+<line x1="880" y1="433" x2="1160" y2="433" stroke="#30363d"/>
+<text x="896" y="458" fill="#e6edf3" font-size="16" font-weight="600">BusinessKey</text>
+<text x="1144" y="458" fill="#e3b341" font-size="14" text-anchor="end">PK</text>
+<text x="896" y="483" fill="#9aa7b4" font-size="16" font-weight="400">Brokered</text>
+<text x="896" y="508" fill="#9aa7b4" font-size="16" font-weight="400">Deal Cancelled</text>
+<text x="896" y="533" fill="#9aa7b4" font-size="16" font-weight="400">Diversity Category</text>
+<text x="600.0" y="626" fill="#9aa7b4" font-size="16" text-anchor="middle">Each dimension filters the fact table through a many-to-one relationship.</text>
+<text x="600.0" y="652" fill="#9aa7b4" font-size="16" text-anchor="middle">A separate _Measures table holds the 27 DAX measures.</text></svg>

@@ -1,0 +1,153 @@
+Total Approved Amount =
+CALCULATE(
+    SUM( Fact_Deals[Approved/Declined Amount] ),
+    Fact_Deals[Decision] = "Approved"
+)
+
+Total Declined Amount =
+CALCULATE(
+    SUM( Fact_Deals[Approved/Declined Amount] ),
+    Fact_Deals[Decision] = "Declined"
+)
+
+Total Disbursed Amount =
+SUM( Fact_Deals[Disbursed/Shipped Amount] )
+
+Total Outstanding Exposure =
+SUM( Fact_Deals[Outstanding Exposure Amount] )
+
+Total Undisbursed Exposure =
+SUM( Fact_Deals[Undisbursed Exposure Amount] )
+
+Deal Count =
+COUNTROWS( Fact_Deals )
+
+Approved Deal Count =
+CALCULATE(
+    COUNTROWS( Fact_Deals ),
+    Fact_Deals[Decision] = "Approved"
+)
+
+Approval Rate =
+DIVIDE(
+    [Approved Deal Count],
+    [Deal Count],
+    0
+)
+
+Disbursement Rate =
+DIVIDE(
+    [Total Disbursed Amount],
+    [Total Approved Amount],
+    0
+)
+
+PY Approved Amount =
+CALCULATE(
+    [Total Approved Amount],
+    SAMEPERIODLASTYEAR( Dim_Date[Date] )
+)
+
+YoY Growth Amount =
+[Total Approved Amount] - [PY Approved Amount]
+
+YoY Growth % =
+DIVIDE(
+    [YoY Growth Amount],
+    [PY Approved Amount],
+    BLANK()
+)
+
+PY Disbursed Amount =
+CALCULATE(
+    [Total Disbursed Amount],
+    SAMEPERIODLASTYEAR( Dim_Date[Date] )
+)
+
+YoY Disbursed Growth % =
+DIVIDE(
+    [Total Disbursed Amount] - [PY Disbursed Amount],
+    [PY Disbursed Amount],
+    BLANK()
+)
+
+Woman Owned Amount =
+SUM( Fact_Deals[Woman Owned Authorized Amount] )
+
+Minority Owned Amount =
+SUM( Fact_Deals[Minority Owned Authorized Amount] )
+
+Small Business Amount =
+SUM( Fact_Deals[Small Business Authorized Amount] )
+
+Woman Owned Ratio =
+DIVIDE(
+    [Woman Owned Amount],
+    [Total Approved Amount],
+    0
+)
+
+Minority Owned Ratio =
+DIVIDE(
+    [Minority Owned Amount],
+    [Total Approved Amount],
+    0
+)
+
+Combined Diversity Ratio =
+DIVIDE(
+    [Woman Owned Amount] + [Minority Owned Amount] + [Small Business Amount],
+    [Total Approved Amount],
+    0
+)
+
+Exposure Utilization Rate =
+DIVIDE(
+    [Total Outstanding Exposure],
+    [Total Approved Amount],
+    0
+)
+
+Undisbursed Ratio =
+DIVIDE(
+    [Total Undisbursed Exposure],
+    [Total Approved Amount],
+    0
+)
+
+Avg Deal Size =
+DIVIDE(
+    [Total Approved Amount],
+    [Approved Deal Count],
+    0
+)
+
+Running Total Approved FY =
+CALCULATE(
+    [Total Approved Amount],
+    DATESYTD(
+        Dim_Date[Date],
+        "9/30"
+    )
+)
+
+Deal Count Rolling 12M =
+CALCULATE(
+    [Deal Count],
+    DATESINPERIOD(
+        Dim_Date[Date],
+        LASTDATE( Dim_Date[Date] ),
+        -12,
+        MONTH
+    )
+)
+
+YoY Growth Status =
+IF( [YoY Growth %] >= 0.05, 1,
+    IF( [YoY Growth %] >= 0, 0, -1 )
+)
+
+Approval Rate Status =
+IF( [Approval Rate] >= 0.85, 1,
+    IF( [Approval Rate] >= 0.70, 0, -1 )
+)
